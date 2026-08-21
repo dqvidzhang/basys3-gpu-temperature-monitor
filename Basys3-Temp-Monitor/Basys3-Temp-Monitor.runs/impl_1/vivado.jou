@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Thu Aug 20 20:11:05 2026
+# Process ID: 29132
+# Current directory: E:/Github/Basys3-Temp-Monitor/Basys3-Temp-Monitor/Basys3-Temp-Monitor.runs/impl_1
+# Command line: vivado.exe -log top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top.tcl -notrace
+# Log file: E:/Github/Basys3-Temp-Monitor/Basys3-Temp-Monitor/Basys3-Temp-Monitor.runs/impl_1/top.vdi
+# Journal file: E:/Github/Basys3-Temp-Monitor/Basys3-Temp-Monitor/Basys3-Temp-Monitor.runs/impl_1\vivado.jou
+# Running On: DESKTOP-IUAETUB, OS: Windows, CPU Frequency: 4192 MHz, CPU Physical cores: 16, Host memory: 33509 MB
+#-----------------------------------------------------------
+source top.tcl -notrace
