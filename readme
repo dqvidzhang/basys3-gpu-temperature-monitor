@@ -1,0 +1,37 @@
+# Basys3 Temperature Monitor
+
+A real-time PC hardware monitor built with a Digilent Basys 3 FPGA, Verilog, Python, UART, and Vivado.
+
+The project reads hardware information from a Windows PC, sends the data over USB serial, and displays the result on the Basys 3 seven-segment display.
+
+## Current Features
+
+- NVIDIA GPU temperature monitoring
+- CPU temperature monitoring
+- Network ping monitoring
+- Python host application
+- UART communication at 115200 baud
+- Verilog UART receiver
+- Four-digit seven-segment display output
+- Digilent Basys 3 FPGA support
+
+## System Overview
+
+```text
+PC Hardware
+    |
+    | Python
+    v
+Hardware Monitoring Script
+    |
+    | UART / USB Serial
+    | 115200 baud
+    v
+Basys 3 FPGA
+    |
+    +--> UART Receiver
+    |
+    +--> Control / Display Logic
+    |
+    v
+Seven-Segment Display
