@@ -1,4 +1,4 @@
-# Basys3 Temperature Monitor
+# Basys3 Temperature Monitor 
 
 A real-time PC hardware monitor built with a Digilent Basys 3 FPGA, Verilog, Python, UART, and Vivado.
 
